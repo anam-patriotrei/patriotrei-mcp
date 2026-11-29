@@ -27,6 +27,7 @@ READ_EMAILS = {
 WRITE_PERMISSIONS: dict[str, set[str]] = {
     "julie@patriotrei.net": {"POST", "PUT", "PATCH"},  # add "DELETE" if she needs deletes
     "wendi@patriotrei.net": {"POST", "PUT", "PATCH"},
+    "bot-cowork": {"POST", "PUT", "PATCH"},  # shared Cowork/Claude API key (MCP_API_KEYS); logs show "bot-cowork", not the person
 }
 
 
